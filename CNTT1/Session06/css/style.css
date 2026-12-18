@@ -1,0 +1,24 @@
+* {
+    background-color: rgb(72, 255, 234);
+    font-family: "Minecraft", sans-serif;
+}
+
+h2,
+li {
+    color: blue;
+    /* font-family: cursive; */
+    text-transform: capitalize;
+    font-size: 20px;
+}
+
+.nhom_1 {
+    color: red;
+}
+
+/* #khong_co_diem_yeu{
+    color: pink;
+} */
+
+ul li ol #khong_co_diem_yeu {
+    color: pink;
+}
