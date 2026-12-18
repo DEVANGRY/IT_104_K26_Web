@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Giới Thiệu Bản Thân</title>
+        <link rel="stylesheet" href="./style.css" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- <style>
+            #uu_diem_nhuoc_diem {
+                color: burlywood;
+                text-align: center;
+                font-weight: 900;
+            }
+
+            li{
+                color: green;
+            }
+        </style> -->
+    </head>
+    <body>
+        <!-- 
+        Thuộc tính của một thẻ : src , href , alt , type , method 
+
+        src = ""
+        type = ""
+
+        Mỗi thẻ có 2 thuộc tính bắt buộc phải nắm được thì mới CSS được 
+            + class : gộp nhiều các thẻ thành các nhóm  
+            + id : đặt tên riêng cho từng thẻ
+            + style : css trực tiếp cho thẻ
+
+        các prop : 
+            tên prop : value;
+    -->
+
+        <!-- 3 cách để mang công cụ CSS dùng trong giao diện HTML -->
+        <!-- 
+
+        Cách 1 : Inline code css : trong một dòng - thẻ
+     
+        Cách 2 : Internal :
+            + Nếu css bằng cách gọi trực tiếp tên đích danh id dùng dấu #
+            + Nếu css bằng cách gọi trực tiếp tên gọi nhóm class dùng dấu .
+    
+        Cách 3 : External : bên ngoài
+            + tạo file css => link file css vào file html => code css
+    -->
+
+        <h1 id="title_head_page">
+            <i>Trần Minh Tiến </i>- Chú Sói Cô Đơn - Thái Nguyên
+        </h1>
+
+        <h2 class="group_1" id="gioi_thieu_ban_than">Giới Thiệu Bản Thân</h2>
+        <p>Thích màu hồng , ghét sự giả dối . Hay đi chơi côn viên Lã là</p>
+
+        <h2
+            class="group_1"
+            style="
+                color: red;
+                font-family: &quot;cursive&quot;;
+                background-color: pink;
+            "
+        >
+            Kỹ Năng Cá Nhân
+        </h2>
+        <ul>
+            <li>Ăn giỏi</li>
+            <li>Học tốt</li>
+            <li>Chăm chỉ</li>
+            <li>Không biết gì</li>
+            <li>Sad boi</li>
+        </ul>
+
+        <h2 class="group_1" id="uu_diem_nhuoc_diem">Ưu điểm - Nhược Điểm</h2>
+        <ol>
+            <li>
+                Ưu điểm
+                <ul>
+                    <li>Ngủ giỏi</li>
+                    <li>Hát Hay</li>
+                    <li>Hái chè giỏi</li>
+                </ul>
+            </li>
+            <li id="nhuoc_diem">
+                Nhược điểm
+                <ul>
+                    <li id="nhuoc_diem">Không có nhược điểm</li>
+                    <li>Hay chém gió</li>
+                    <li>Bốc đầu</li>
+                </ul>
+            </li>
+        </ol>
+    </body>
+</html>

@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+* {
+    font-family: "Bitcount Grid Double", system-ui;
+}
+
+#nhuoc_diem {
+    background-color: rgb(206, 180, 180);
+    color: azure;
+    font-size: 20px;
+    text-transform: uppercasse;
+}
+
+#nhuoc_diem ul li,
+#gioi_thieu_ban_than {
+    color: green;
+}
