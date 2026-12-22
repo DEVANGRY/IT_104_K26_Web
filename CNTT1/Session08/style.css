@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* 
+    Lesson 01 : Đơn vị đo trong css được chia mấy loại : 2 (tuyệt đối , tương đối)
+        Tuyệt đối : px , pt 
+        Tương đối : % , vh , vw , rem , em 
+*/
+
+/* Đơn vị tuyệt đối */
+.badge {
+    font-size: 50px;
+}
+
+/* Đơn vị tương đối : luôn luôn cần một mốc để đối chiếu*/
+
+/* vh , vw : đo theo mốc là viewport (màn hình web)*/
+
+#first_kill {
+    background-color: aquamarine;
+    /* width: 500px;
+    height: 500px; */
+    width: 50vw;
+    height: 50vh;
+}
+
+/* % : đo theo mốc là phần tử cha*/
+#author {
+    background-color: pink;
+    width: 50%;
+}
+
+/* 
+    rem : mốc là thẻ HTML (độ chữ HTML là 16px)
+ */
+
+HTML {
+    font-size: 20px;
+}
+
+footer {
+    font-size: 1rem;
+}
+
+/* em : lấy mốc là cỡ chữ của thẻ cha */
+
+#lop_du_phong {
+    font-size: 30px;
+}
+
+.text_lop {
+    font-size: 1em;
+}
+
+/* 
+Tất cả các thẻ trong html đều cấu tạo 
+là hình chữ nhật : box model : 
+    content (nội dung) , 
+    padding (khoảng cách giữa hộp với quà),
+    border (vỏ hộp),
+    margin (khoảng cách giữa các hộp quà)
+*/
+
+#author {
+    width: 200px;
+    padding: 20px;
+    border: 3px solid red;
+    /* border-radius: 20px; */
+    margin: 70px;
+}
+
+/* pos */
+
+#lop_du_phong {
+    background-color: bisque;
+    /* position: relative; */
+    /* top: -200px;
+    left: 50px;
+    right: ;
+    bottom: ; */
+    position: absolute;
+    bottom: -100px;
+    /* top: 200px; */
+    /* top: 200px; */
+}
+
+article {
+    position: relative;
+    z-index: 1000;
+}

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap");
 
 * {
     font-family: "Bitcount Grid Double", system-ui;
@@ -14,4 +14,11 @@
 #nhuoc_diem ul li,
 #gioi_thieu_ban_than {
     color: green;
+}
+
+#gioi_thieu_ban_than {
+    /* text-align : căn chữ theo chiều ngang */
+    text-align: center;
+    /* opactity :  làm mờ chữ*/
+    opacity: 1;
 }

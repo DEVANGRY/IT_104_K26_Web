@@ -1,0 +1,81 @@
+/* reset css */
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* 
+    ĐƠn vị đo trong CSS : 2 loại (tương đối , tuyệt đối)
+        + Đơn vị đo tuyệt đối : px 
+        + Đơn vị đo tương đối : % , rem , em , vh , vw
+            => vh : 1% chiều cao của viewport height (màn hình thiết bị hiển thị)
+               vw
+                - VD : 10vh
+            => % : tính theo phần tử cha trực tiếp
+
+            => rem : size của thẻ HTML (16px) 1 rem = 16px
+
+            => em : tính phần tử cha trực tiếp
+
+*/
+
+h1 {
+    font-size: 70px;
+}
+
+/* Chiều cao dài 500px */
+#zoom_screen {
+    background-color: pink;
+    height: 500px;
+    width: 500px;
+    position: relative;
+    z-index: 1000;
+}
+
+/* Chiều cao chiếm 50% toàn màn hình */
+#first_zoom_vh {
+    background-color: rgb(67, 245, 67);
+    height: 50vh;
+    width: 50vw;
+}
+
+#ban_chay {
+    width: 50%;
+    background-color: blue;
+    color: burlywood;
+}
+
+html {
+    font-size: 20px;
+}
+
+footer {
+    font-size: 1rem;
+}
+
+#author {
+    font-size: 1.5em;
+}
+
+/* Trong hộp box-model : content , padding ,border , margin */
+h3 {
+    background-color: aqua;
+    height: 100px;
+    width: 200px;
+    padding: 20px;
+    /* padding: 20px 30px 40px 50px; */
+    /* padding: 20px 40px 50px; */
+
+    border: 2px solid red;
+
+    margin: 50px;
+    /* margin-top: 200px; */
+}
+
+h3 {
+    /* position: sticky; */
+    position: absolute;
+    bottom: 100px;
+    left: 200px;
+}
