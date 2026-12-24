@@ -1,0 +1,68 @@
+/* Reset css */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    width: 100px;
+}
+
+#header_home {
+    background-color: aquamarine;
+    /* 
+    flex : là biến trục chính của các phần tử con
+    đi theo chiều ngang
+    */
+    display: flex;
+
+    /* điều chỉnh trục chính của thẻ */
+    flex-direction: row;
+
+    /* Căn các phần tử con theo trục chính */
+    justify-content: space-evenly;
+
+    /* Căn các phần tử con theo trục phụ */
+    align-items: center;
+
+    padding: 10px;
+}
+
+#list_item {
+    display: flex;
+    list-style-type: none;
+    /* 
+    gap : khoảng cách giữa các phần tử con phải
+    đi cùng display là flex
+    */
+    gap: 15px;
+}
+
+a {
+    text-decoration: none;
+    /* background-color: blanchedalmond; */
+}
+
+button {
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#btn_register {
+    background-color: greenyellow;
+}
+
+#list_box {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background-color: chartreuse;
+    width: 200px;
+    height: 200px;
+}
