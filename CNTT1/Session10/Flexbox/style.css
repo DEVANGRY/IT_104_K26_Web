@@ -1,0 +1,59 @@
+/* reset CSS  */
+@import url("https://fonts.cdnfonts.com/css/minecraft-3");
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Minecraft", sans-serif;
+}
+
+header {
+    /* background-color: aquamarine; */
+    display: flex;
+
+    padding: 15px 10px;
+
+    /* Thuộc tính dùng để chỉnh trục */
+    flex-direction: row;
+
+    /* căn con theo trục chính */
+    justify-content: space-around;
+
+    /* căn con theo trục phụ */
+    align-items: center;
+}
+
+img {
+    width: 150px;
+}
+
+a {
+    /* mất gạch chân của thẻ a */
+    text-decoration: none;
+}
+
+ul {
+    /* Mất các chấm đầu dòng danh sách */
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 5px 20px;
+    background-color: chartreuse;
+    border-radius: 15px;
+}
+
+.box {
+    background-color: red;
+    height: 200px;
+    width: 200px;
+    margin: 20px;
+}
+
+#list_item {
+    display: flex;
+    flex-wrap: wrap;
+}
