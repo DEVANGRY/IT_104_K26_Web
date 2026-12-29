@@ -1,0 +1,23 @@
+h1 {
+    background-color: aqua;
+}
+
+a {
+    background-color: aquamarine;
+}
+
+span {
+    background-color: blue;
+}
+
+.box {
+    margin: 20px 0;
+    background-color: red;
+}
+
+#list_item {
+    display: flex;
+    gap: 20px;
+
+    justify-content: space-between;
+}

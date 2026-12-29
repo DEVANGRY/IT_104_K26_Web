@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    /* Căn thoe trục chính */
+
+    align-items: center;
+    /* trục phụ */
+    height: 100vh;
+    background-color: aquamarine;
+}
+
+.box {
+    width: 200px;
+    max-width: 100%;
+    height: 200px;
+    background-color: red;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 
+
+Các thiết bị hay dùng để lướt web: chiều ngang
++ máy tính :  1240px -> 1920px -> lớn hơn nữa  
++ tablet , ipad : 768px -> 1239px 
++ điện thoại : 360px -> 767px
+
+breakpoint : 
+điểm ngắt (tablet và máy tính là 1239)
+điểm ngắt (tablet và điện thoại là 767)
+
+*/
+
+/* 
+    min-width : giá trị màn hình nhỏ nhất mà css nhận
+    max-width : giá trị màn hình lớn nhất mà css nhận 
+*/
+
+/* code cho màn hình máy tính */
+@media screen and (min-width: 1240px) {
+    /* code css trong này sẽ work */
+    main {
+        background-color: pink;
+    }
+}
+
+/*  code cho màn hình tablet hiểu */
+
+@media screen and (min-width: 768px) and (max-width: 1239px) {
+    main {
+        background-color: aqua;
+    }
+}
+
+/* code cho màn điện thoại */
+@media screen and (max-width: 767px) {
+    main {
+        flex-direction: column;
+    }
+}

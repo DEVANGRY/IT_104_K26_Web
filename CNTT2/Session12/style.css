@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    background-color: burlywood;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 3 thiết bị chính mà user hay dùng : máy tính , tablet , điện thoại */
+/* Độ dài , rộng của 3 thiết bị tương ứng như thế nào */
+
+/* điện thoại width: 390px -  768px */
+
+/* tablet : 769px - 1023px */
+
+/* Máy tính : > 1024px */
+
+/* breakpoint : điểm cắt (768 px , 1024px)*/
+
+/* 2 loại : mobile first và desktop first  */
+
+/* 
+max-width : chiều ngang lớn nhất 
+, 
+min-width : chiều ngang bé nhất 
+ */
+
+@media (min-width: 1023px) {
+    /* max : tức cứ lớn hơn 1023px thì tất cả css ở trong {} không nhận */
+    main {
+        flex-direction: column;
+    }
+    .box {
+        background-color: red;
+    }
+}
+
+/* màn hình cho tablet */
+@media (min-width: 769px) and (max-width: 1023px) {
+    
+}
+
+/* màn hình cho điện thoại */
+@media (max-width: 768px) {
+
+}
